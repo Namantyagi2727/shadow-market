@@ -1,8 +1,16 @@
-# Shadow Market
+# Shadow Market · A live pitch assistant
 
-**A live pitch room with two AI assistants.** The founder pitches out loud. The judges' laptop listens, and a team of six AI specialists (market size, competitors, startup history, go-to-market, social, sales) researches the idea in real time with live Google Search, a 200-buyer Decisions API check and a backtested analyst, then suggests the sharpest questions to ask. When a judge asks *anything*, the founder's laptop shows a fact-checked answer in about 5 seconds and updates it with a live web search of that exact question. Behind it, the full pipeline can build the MVP, send browser agents through it, and fix it.
+One laptop helps judges research a pitch and ask questions. The other listens for each question and drafts an answer for the founder.
 
-**▶ Demo video (1 min): https://youtu.be/J-CM9RrJbDA**
+[Watch the one-minute demo](https://youtu.be/J-CM9RrJbDA) · [Explore the pitch room](#live-pitch-session-the-main-demo)
+
+## The score we couldn’t trust
+
+![The analyst scored 0.96 ROC-AUC with photos that leaked outcomes, versus 0.88 with text alone.](docs/pitch.svg)
+
+We tested the launch prediction component on 120 completed Kickstarter campaigns. Some creators had added funding announcements to their photos. The analyst could read the outcome.
+
+We removed photos from every approach and kept both the [original run](eval/RESULTS_leaky_with_images.md) and the [text-only evaluation](eval/RESULTS.md).
 
 Built in one day at the **Gemini 4 NYC Hackathon** (Nov 21, 2026) by Naman ([@Namantyagi2727](https://github.com/Namantyagi2727)) and Arnab ([@arnabdas1999](https://github.com/arnabdas1999)).
 Track: **Problem Statement 1 — 5 Sigma** (+ Managed Agents).
